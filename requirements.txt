@@ -1,0 +1,13 @@
+# Core calculations: Python 3.12.14. For figure rendering add the QGIS Python / GDAL bindings.
+numpy==2.5.4
+scipy==1.18.1
+geopandas==1.2.0
+pandas==3.1.0
+shapely==2.2.0
+rasterio==1.5.2
+pyproj==3.8.0
+scikit-image==0.26.0
+pyogrio==0.13.0
+networkx==3.7
+matplotlib==3.11.2
+affine==3.0.1
